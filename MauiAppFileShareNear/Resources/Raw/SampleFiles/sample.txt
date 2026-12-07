@@ -1,0 +1,2 @@
+This is a sample text file packaged with the app.
+It is copied into the app's internal storage on first launch so it can be listed and shared.
